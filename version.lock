@@ -1,88 +1,88 @@
 {
-  "buildHash": "4276729f75cc16e42258b20e87af69b9",
+  "buildHash": "6be27e96367a2a7d4d336342fa37200a",
   "jsApi": {
-    "apiInstances": [],
     "apiAliases": {
-      "TransitionModifiers pay ctx": "(List (TransitionModifier pay ctx))",
-      "ReducerFn pay ctx": "(String -> pay -> Maybe ctx -> Maybe ctx)",
-      "ControllerFn pay ctx": "(String -> Machine pay ctx -> Stateish pay ctx -> Either (Stateish pay ctx) (Stateish pay ctx))",
-      "Stateish pay ctx": "(Maybe (State pay ctx))",
-      "ActionFn pay ctx": "(String -> pay -> Maybe ctx -> {})",
-      "Transitions pay ctx": "(List (Transition pay ctx))",
-      "GuardianFn pay ctx": "(String -> pay -> Maybe ctx -> Boolean)"
+       "ActionFn pay ctx": "(String -> pay -> Maybe ctx -> {})",
+       "ControllerFn pay ctx": "(String -> Machine pay ctx -> Stateish pay ctx -> Either (Stateish pay ctx) (Stateish pay ctx))",
+       "GuardianFn pay ctx": "(String -> pay -> Maybe ctx -> Boolean)",
+       "ReducerFn pay ctx": "(String -> pay -> Maybe ctx -> Maybe ctx)",
+       "Stateish pay ctx": "(Maybe (State pay ctx))",
+       "TransitionModifiers pay ctx": "(List (TransitionModifier pay ctx))",
+       "Transitions pay ctx": "(List (Transition pay ctx))"
     },
+    "apiInstances": [],
     "apiInterfaces": {},
     "apiNames": {},
     "apiTypes": {
-      "Controller pay ctx": [
-        "InvalidController String (Machine pay ctx) (Set String)",
-        "Controller (Maybe ctx) (Machine pay ctx) (Stateish pay ctx) (ControllerFn pay ctx)"
-      ],
-      "Transition pay ctx": [
-        "Transition TransitionPath (TransitionModifiers pay ctx)",
-        "ImmediateTransition TransitionPath (TransitionModifiers pay ctx)"
-      ],
-      "Machine pay ctx": [
-        "Machine String (List (State pay ctx)) (Maybe (State pay ctx))"
-      ],
-      "TransitionModifier pay ctx": [
-        "Guard (GuardianFn pay ctx)",
-        "Action (ActionFn pay ctx)",
-        "PostAction (ActionFn pay ctx)",
-        "Reducer (ReducerFn pay ctx)",
-        "InvalidModifier String"
-      ],
-      "TransitionPath": [
-        "TransitionPath String String",
-        "ImmediatePath String"
-      ],
-      "State pay ctx": [
-        "State String (List (Transition pay ctx))",
-        "FinalState String"
-      ]
+       "Controller pay ctx": [
+           "InvalidController String (Machine pay ctx) (Set String)",
+           "Controller (Maybe ctx) (Machine pay ctx) (Stateish pay ctx) (ControllerFn pay ctx)"
+       ],
+       "Machine pay ctx": [
+           "Machine String (List (State pay ctx)) (Maybe (State pay ctx))"
+       ],
+       "State pay ctx": [
+           "State String (List (Transition pay ctx))",
+           "FinalState String"
+       ],
+       "Transition pay ctx": [
+           "Transition TransitionPath (TransitionModifiers pay ctx)",
+           "ImmediateTransition TransitionPath (TransitionModifiers pay ctx)"
+       ],
+       "TransitionModifier pay ctx": [
+           "Guard (GuardianFn pay ctx)",
+           "Action (ActionFn pay ctx)",
+           "PostAction (ActionFn pay ctx)",
+           "Reducer (ReducerFn pay ctx)",
+           "InvalidModifier String"
+       ],
+       "TransitionPath": [
+           "TransitionPath String String",
+           "ImmediatePath String"
+       ]
     }
   },
   "llvmApi": {
-    "apiInstances": [],
     "apiAliases": {
-      "TransitionModifiers pay ctx": "(List (TransitionModifier pay ctx))",
-      "ReducerFn pay ctx": "(String -> pay -> Maybe ctx -> Maybe ctx)",
-      "ControllerFn pay ctx": "(String -> Machine pay ctx -> Stateish pay ctx -> Either (Stateish pay ctx) (Stateish pay ctx))",
-      "Stateish pay ctx": "(Maybe (State pay ctx))",
-      "ActionFn pay ctx": "(String -> pay -> Maybe ctx -> {})",
-      "Transitions pay ctx": "(List (Transition pay ctx))",
-      "GuardianFn pay ctx": "(String -> pay -> Maybe ctx -> Boolean)"
+       "ActionFn pay ctx": "(String -> pay -> Maybe ctx -> {})",
+       "ControllerFn pay ctx": "(String -> Machine pay ctx -> Stateish pay ctx -> Either (Stateish pay ctx) (Stateish pay ctx))",
+       "GuardianFn pay ctx": "(String -> pay -> Maybe ctx -> Boolean)",
+       "ReducerFn pay ctx": "(String -> pay -> Maybe ctx -> Maybe ctx)",
+       "Stateish pay ctx": "(Maybe (State pay ctx))",
+       "TransitionModifiers pay ctx": "(List (TransitionModifier pay ctx))",
+       "Transitions pay ctx": "(List (Transition pay ctx))"
     },
+    "apiInstances": [],
     "apiInterfaces": {},
     "apiNames": {},
     "apiTypes": {
-      "Controller pay ctx": [
-        "InvalidController String (Machine pay ctx) (Set String)",
-        "Controller (Maybe ctx) (Machine pay ctx) (Stateish pay ctx) (ControllerFn pay ctx)"
-      ],
-      "Transition pay ctx": [
-        "Transition TransitionPath (TransitionModifiers pay ctx)",
-        "ImmediateTransition TransitionPath (TransitionModifiers pay ctx)"
-      ],
-      "Machine pay ctx": [
-        "Machine String (List (State pay ctx)) (Maybe (State pay ctx))"
-      ],
-      "TransitionModifier pay ctx": [
-        "Guard (GuardianFn pay ctx)",
-        "Action (ActionFn pay ctx)",
-        "PostAction (ActionFn pay ctx)",
-        "Reducer (ReducerFn pay ctx)",
-        "InvalidModifier String"
-      ],
-      "TransitionPath": [
-        "TransitionPath String String",
-        "ImmediatePath String"
-      ],
-      "State pay ctx": [
-        "State String (List (Transition pay ctx))",
-        "FinalState String"
-      ]
+       "Controller pay ctx": [
+           "InvalidController String (Machine pay ctx) (Set String)",
+           "Controller (Maybe ctx) (Machine pay ctx) (Stateish pay ctx) (ControllerFn pay ctx)"
+       ],
+       "Machine pay ctx": [
+           "Machine String (List (State pay ctx)) (Maybe (State pay ctx))"
+       ],
+       "State pay ctx": [
+           "State String (List (Transition pay ctx))",
+           "FinalState String"
+       ],
+       "Transition pay ctx": [
+           "Transition TransitionPath (TransitionModifiers pay ctx)",
+           "ImmediateTransition TransitionPath (TransitionModifiers pay ctx)"
+       ],
+       "TransitionModifier pay ctx": [
+           "Guard (GuardianFn pay ctx)",
+           "Action (ActionFn pay ctx)",
+           "PostAction (ActionFn pay ctx)",
+           "Reducer (ReducerFn pay ctx)",
+           "InvalidModifier String"
+       ],
+       "TransitionPath": [
+           "TransitionPath String String",
+           "ImmediatePath String"
+       ]
     }
   },
-  "versionHash": "25e64aa754c310d45c1e084d574c1bb0"
+  "versionHash": "cc9277bdbe32ee7d701e38b33f439011"
 }

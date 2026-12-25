@@ -15,13 +15,22 @@ hooks = [
     entry="bash -c 'for x in \"$@\"; do madlib format -i \"$x\" --fix; done' --",
     language="system",
     files = "\\.mad$"
-  }
-  # {
-  #   id ="pilcrow",
-  #   name="pilcrow",
-  #   entry="madlib run src/Cli.mad -- -i README.raw.md -o README.md --repo brekk/pilcrow --force",
-  #   language="system",
-  #   files = "README\\.raw\\.md$|madlib\\.json$",
-  #   verbose=true
-  # }
+  },
+  {
+    id ="madlib-readme",
+    name="madlib readme",
+    entry="pilcrow -i README.md --repo brekk/outline --auto",
+    language="system",
+    files = "README\\.md$|madlib\\.json$",
+    verbose=true,
+    pass_filenames = false
+  },
+  {
+    id ="madlib-test",
+    name="madlib test",
+    entry="madlib test",
+    language="system",
+    files = "\\.spec\\.mad$",
+    pass_filenames = false
+  },
 ]

@@ -154,9 +154,7 @@ export stateFromEvent = (eventMap, states, stateName, eventName) => pipe(
 // _step does not check validity based on guards!
 _step :: String -> String -> Machine pay ctx -> Stateish pay ctx
 _step = (ev, stateName, mch) => if (Machine.hasEvent(ev, mch)) {
-  pipe(
-    stateFromEvent(Machine.eventMap(mch), Machine.rawStates(mch), stateName),
-  )(ev)
+  stateFromEvent(Machine.eventMap(mch), Machine.rawStates(mch), stateName, ev)
 } else {
   Nothing
 }
@@ -201,7 +199,7 @@ processActionsWithFilter = (filter, ev, payload, ctx, tr) => pipe(
     ctx,
   ),
 )(tr)
-processActions = processActionsWithFilter(Modifier.isAction)
+processActions = processActionsWithFilter(Modifier.isStrictAction)
 postprocessActions = processActionsWithFilter(Modifier.isPostAction)
 processAllImmediateTransitions :: (Show pay, Show ctx) => String
   -> pay
@@ -213,7 +211,6 @@ processAllImmediateTransitions = (stateName, payload, _ctx, trx) => pipe(
     (#[st, innerCtx], tr) => {
       return if (Transition.checkImmediate(payload, innerCtx, tr)) do {
         // jimble jamble up an event from thin snare
-
         ev = Transition.name(tr)
         // actions get the current context but don't change it
         processActions(ev, payload, innerCtx, tr)
